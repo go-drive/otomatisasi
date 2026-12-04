@@ -55,9 +55,8 @@ Daftar modul otomatisasi yang tersedia berdasarkan platform layanan yang didukun
 ## ⚙️ Cara Penggunaan
 
 1. **Pengguna / Pembeli:** Jalankan file **`Robot.exe`**.
-2. **Pengembang / Developer:** Jalankan file **`2_Jalankan_Robot.bat`**.
-3. Ketik angka pada menu terminal untuk memilih platform layanan dan tugas yang ingin dijalankan.
-4. Robot akan bekerja secara otomatis hingga proses selesai. Seluruh data hasil *output* akan tersimpan di dalam folder `Data_...` yang sesuai di samping file robot.
+2. Ketik angka pada menu terminal untuk memilih platform layanan dan tugas yang ingin dijalankan.
+3. Robot akan bekerja secara otomatis hingga proses selesai. Seluruh data hasil *output* akan tersimpan di dalam folder `Data_...` yang sesuai di samping file robot.
 
 ## 🤖 Teknologi AI & Kontribusi
 
