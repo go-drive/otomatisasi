@@ -36,7 +36,7 @@ Daftar modul otomatisasi yang tersedia berdasarkan platform layanan yang didukun
 
    > **Catatan Otorisasi:** Saat menjalankan Apps Script untuk pertama kali, Google akan menampilkan peringatan *"Google belum memverifikasi aplikasi ini"*. Ini adalah hal yang **normal dan aman** — script tersebut hanya menjembatani koneksi antar-file di dalam Akun Google Anda sendiri. Klik *Lanjutan (Advanced)* → *Buka Program Prodeskel (tidak aman)* → *Izinkan (Allow)*.
 
-### SIKS-NG (Kemensos RI Data Scraper AI)
+### SIKS-NG (Kemensos RI)
 1. **Penyalinan Data Massal ke Excel**  
    Mengekstrak data penerima bantuan dan data keluarga dari situs SIKS-NG Kemensos RI (Data BNBA DTSEN, Data DTKS, maupun URL kustom) langsung ke dalam file Excel (`.xlsx`).
 2. **Pengurai Kartu Keluarga Cerdas (Smart Card Parser)**  
