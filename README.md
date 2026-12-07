@@ -38,17 +38,23 @@ Daftar modul otomatisasi yang tersedia berdasarkan platform layanan yang didukun
 
 ### SIKS-NG (Kemensos RI)
 1. **Penyalinan Data Massal ke Excel**  
-   Mengekstrak data penerima bantuan dan data keluarga dari situs SIKS-NG Kemensos RI (Data BNBA DTSEN, Data DTKS, maupun URL kustom) langsung ke dalam file Excel (`.xlsx`).
-2. **Pengurai Kartu Keluarga Cerdas (Smart Card Parser)**  
-   Mendeteksi tampilan data vertikal/kartu dan memecahnya secara otomatis menjadi kolom-kolom terpisah yang terstruktur: *Nomor KK*, *Nama Kepala Keluarga*, *Alamat*, *Desil*, *Status Perlinsos*, dan *Status Keaktifan*.
-3. **Preservasi Nomor Identitas (Anti-Eksponensial)**  
-   Menjaga nomor berdigit panjang (Nomor KK dan NIK $\ge$ 10 digit) tetap sebagai teks murni di Excel agar terhindar dari notasi ilmiah (`1.81001E+15`).
-4. **Styling Excel Rapi & Otomatis**  
-   Menambahkan kolom nomor urut otomatis, styling header biru navy profesional, border pada tiap sel, serta penyesuaian lebar kolom otomatis.
-5. **Analisis AI Terintegrasi (Google Gemini AI)**  
-   Menganalisis screenshot tata letak tabel dan alur kerja menggunakan AI Gemini Vision, dilengkapi sistem kompresi gambar dan *instant template fallback* agar proses tetap berjalan cepat dan responsif.
-6. **Navigasi Pagination Fleksibel & Ramah CAPTCHA**  
-   Mendukung mode Semi-Otomatis (aman untuk menyelesaikan verifikasi CAPTCHA matematika antar-halaman) maupun mode Otomatis Penuh.
+   Mengekstrak data penerima bantuan dan data keluarga dari situs SIKS-NG Kemensos RI (Data BNBA DTSEN, Data DTKS, maupun URL kustom) langsung ke dalam file Excel (`.xlsx`), termasuk detail Desil Nasional, Potensi Desil, Program Bansos Aktif, dan Daftar Anggota Keluarga secara hierarkis.
+2. **Pengisian Formulir Otomatis Multi-Sumber (Wizard DTSEN BPS)**  
+   Mengisi formulir SIKS-NG / DTSEN BPS secara bertahap dengan AI Vision + DOM Inspector dari Excel/CSV, Google Spreadsheet, Portal Web Lokal, maupun Tab Browser lain (termasuk konfirmasi wilayah via modal dan unduh/upload foto on-demand).
+3. **Pengurai Kartu Keluarga & Preservasi Nomor Identitas**  
+   Memecah tampilan kartu vertikal secara otomatis, membuka sensor (`***`) via hover cursor, dan menjaga nomor berdigit panjang (Nomor KK dan NIK $\ge$ 10 digit) tetap sebagai teks murni di Excel agar terhindar dari notasi ilmiah (`1.81001E+15`).
+4. **Analisis AI Terintegrasi (Google Gemini AI + Rotasi Multi-Token)**  
+   Dilengkapi rotasi token otomatis bila kuota habis, *instant template fallback*, serta navigasi pagination Semi-Otomatis & Otomatis Penuh yang aman terhadap gangguan CAPTCHA.
+
+### Asisten Agent (Otomasi AI Multi-Fungsi Bebas)
+1. **Cukup Token + Instruksi Bebas**  
+   Masukkan API Key Gemini AI (mendukung rotasi multi-token) dan instruksi bahasa Indonesia apa saja — agen akan menentukan langkah dan mengerjakannya secara otonom.
+2. **Otomasi Web & Browser Universal**  
+   Buka URL apa saja, isi formulir (dari Excel/CSV, Google Sheet, Tab Browser lain, atau Portal Paste lokal), tangani modal/popup, multi-tab, upload/download file, serta salin tabel/kartu halaman web ke Excel.
+3. **Pengolah Dokumen Excel (`.xlsx`/`.csv`) & Word (`.docx`)**  
+   Mengolah file Excel (filter, urutkan, rekap `SUM`/`COUNT`, gabung tabel, rumus Excel, multi-sheet), membuat dokumen laporan Word terstruktur (heading, daftar, tabel biru navy), maupun pengisian massal template Word (`{{KOLOM}}` / `[KOLOM]`).
+4. **Pengambil Bahan Multi-Sumber**  
+   Dapat memakai bahan dari banyak sumber sekaligus: URL web, Google Spreadsheet, Excel, CSV, Word (`.docx`), PDF (`.pdf`), teks/JSON, maupun halaman browser Chrome yang sedang dibuka.
 
 <!-- Tambahkan platform baru di bawah ini sesuai ketersediaan layanan -->
 
