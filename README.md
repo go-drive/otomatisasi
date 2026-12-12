@@ -46,6 +46,16 @@ Daftar modul otomatisasi yang tersedia berdasarkan platform layanan yang didukun
 4. **Analisis AI Terintegrasi (Google Gemini AI + Rotasi Multi-Token)**  
    Dilengkapi rotasi token otomatis bila kuota habis, *instant template fallback*, serta navigasi pagination Semi-Otomatis & Otomatis Penuh yang aman terhadap gangguan CAPTCHA.
 
+### Auto Jawab AI (Pilihan Ganda & Esai)
+1. **Pemantau Halaman Otomatis Tanpa Perintah Tambahan**  
+   Cukup masukkan API Key Gemini AI (mendukung rotasi multi-token) dan URL halaman target. Sistem membuka Chrome persisten dan terus memantau perpindahan menu/tab/halaman maupun tombol *Selanjutnya* secara otomatis.
+2. **Hemat Kuota (Zero-Call saat Kosong)**  
+   Jika halaman aktif tidak memiliki pertanyaan (misalnya dashboard, menu navigasi, kotak pencarian, atau *invisible reCAPTCHA*), sistem hanya memantau tanpa memanggil API AI.
+3. **Deteksi Multi-Format & Klik Cerdas 3 Metode**  
+   Mendukung pilihan ganda (`radio` & `checkbox`), pilihan tombol/kartu non-checkbox (`choice_custom`), dropdown (`<select>`), serta isian esai (`textarea` / `contenteditable` / input teks), termasuk `iframe` *same-origin*. Untuk opsi pilihan, sistem memverifikasi apakah pilihan benar-benar tampil terpilih dan otomatis mencoba hingga 3 metode (DOM click, klik mouse fisik, dan klik pembungkus + keyboard).
+4. **Notifikasi Fallback di Pojok Kanan Bawah Browser**  
+   Saat semua metode klik otomatis berhasil, sistem bekerja senyap tanpa notifikasi tambahan. Hanya jika semua metode klik gagal menandai opsi, notifikasi saran muncul di pojok kanan bawah browser agar Anda tinggal mengklik manual dan sistem otomatis melanjutkan ke soal berikutnya.
+
 ### Asisten Agent (Otomasi AI Multi-Fungsi Bebas)
 1. **Cukup Token + Instruksi Bebas**  
    Masukkan API Key Gemini AI (mendukung rotasi multi-token) dan instruksi bahasa Indonesia apa saja — agen akan menentukan langkah dan mengerjakannya secara otonom.
